@@ -1,0 +1,138 @@
+body {
+    position: relative;
+    color: black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    overflow: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('images/rps.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(10px);
+    z-index: -1;
+}
+
+.title {
+    font-size: 36px;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.move-button {
+    margin-top: 0px;
+    background-color: transparent;
+    border: 5px solid rgb(243, 129, 129);
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 5px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    width: 220px;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.move-button:hover {
+    transform: scale(1.1);
+    border-color: gold;
+}
+
+.move-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.move-icon {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.label {
+    margin-top: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
+
+.scoreboard {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.result {
+    font-size: 24px;
+    margin: 15px 0 5px 0;
+    font-weight: bold;
+}
+
+.js-move {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.controls {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+button.reset-btn, button.autoplay-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background: rgb(234, 234, 102);
+    color: rgb(122, 39, 39);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button.reset-btn:hover, button.autoplay-btn:hover {
+    background: gold;
+    transform: scale(1.05);
+}
+
+button.autoplay-btn.active {
+    background: rgb(129, 243, 129);
+    color: rgb(39, 122, 39);
+}
+
+.speed-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.speed-control label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.speed-control input {
+    width: 100px;
+}

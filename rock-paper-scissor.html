@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rock Paper Scissors</title>
+<link rel="stylesheet" href="rock-paper.css">
+</head>
+<body>
+
+<p class="title">Rock Paper Scissors</p>
+
+<div class="buttons-container">
+    <div>
+        <button onclick="Playgame('Rock')" class="move-button" id="rockBtn">
+            <img src="images/Rockk.png" class="move-icon">
+        </button>
+        <div class="label">Rock</div>
+    </div>
+
+    <div>
+        <button onclick="Playgame('Paper')" class="move-button" id="paperBtn">
+            <img src="images/papeer.png" class="move-icon">
+        </button>
+        <div class="label">Paper</div>
+    </div>
+
+    <div>
+        <button onclick="Playgame('Scissor')" class="move-button" id="scissorBtn">
+            <img src="images/sci.png" class="move-icon">
+        </button>
+        <div class="label">Scissor</div>
+    </div>
+</div>
+
+<p class="scoreboard js-score"></p>
+<p class="result"></p>
+<p class="js-move"></p>
+
+<div class="controls">
+    <button onclick="toggleAutoPlay()" class="autoplay-btn" id="autoplayBtn">Auto-Play</button>
+    <button onclick="resetScore()" class="reset-btn">Reset</button>
+    <div class="speed-control">
+        <label for="speedSlider">Speed:</label>
+        <input type="range" id="speedSlider" min="100" max="2000" value="1000" step="100">
+        <span id="speedDisplay">1.0s</span>
+    </div>
+</div>
+
+<script src="rock-paper.js"></script>
+
+</body>
+</html>
